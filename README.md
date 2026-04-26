@@ -112,3 +112,10 @@ System Architect and Concept Creator
 
 The core TRION implementation is currently maintained in a private repository.
 Public documentation reflects the canonical architecture and conceptual framework.
+
+---
+## Tests
+
+* Reference C implementation: 216/216 tests PASS
+* Deterministic benchmark verified across 10+ pipeline layers  
+* Final frozen hash: 0x25D6DB08BAD0F49E (AEK Rings v1.1)
